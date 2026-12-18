@@ -106,9 +106,9 @@ svg.seeds{position:absolute;left:-34%;top:44%;width:96%;height:42%;pointer-event
 @keyframes sway{50%{transform:rotate(2.5deg)}}
 .ground{height:14px;margin:0 -24px;background:repeating-linear-gradient(90deg,var(--wood) 0 120px,#5C3F28 120px 122px);border-radius:3px;opacity:.9}
 /* Gate intro */
-.gate{position:fixed;inset:0;z-index:100;perspective:1600px;display:flex;background:radial-gradient(ellipse at 50% 20%,#F8EBC2,#E3ECD9 60%,#CFDDBF);transition:background .4s ease .5s}
+.gate{position:fixed;inset:0;z-index:100;perspective:1600px;display:flex;background:radial-gradient(ellipse at 50% 20%,#F8EBC2,#E3ECD9 60%,#CFDDBF);transition:background .6s ease 1s}
 .gate.open{background:transparent;pointer-events:none}
-.door{position:relative;width:50%;height:100%;transition:transform .9s cubic-bezier(.6,.05,.25,1);
+.door{position:relative;width:50%;height:100%;transition:transform 1.6s cubic-bezier(.6,.05,.25,1);
   background:repeating-linear-gradient(90deg,#7A5536 0 64px,#6B4A2F 64px 66px,#80593A 66px 128px,#5C3F28 128px 130px);box-shadow:inset 0 0 0 14px #4E3522}
 .door::before{content:"";position:absolute;left:14px;right:14px;top:22%;height:18px;background:#4E3522;box-shadow:0 46vh 0 #4E3522}
 .door.left{transform-origin:left center}.door.right{transform-origin:right center}
@@ -603,11 +603,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   // Gate
   var gate=document.getElementById('gate'),seen=false;
   try{seen=sessionStorage.getItem('andyne-gate')==='1'}catch(e){}
-  function openGate(){if(gate.classList.contains('open'))return;gate.classList.add('open');try{sessionStorage.setItem('andyne-gate','1')}catch(e){}setTimeout(function(){gate.style.display='none'},1100);setTimeout(grow,350);}
+  function openGate(){if(gate.classList.contains('open'))return;gate.classList.add('open');try{sessionStorage.setItem('andyne-gate','1')}catch(e){}setTimeout(function(){gate.style.display='none'},1900);setTimeout(grow,350);}
   if(seen||reduce){gate.style.display='none';setTimeout(grow,150)}
   else{document.getElementById('gate-btn').addEventListener('click',openGate);
     ['wheel','touchstart','keydown'].forEach(function(ev){window.addEventListener(ev,openGate,{once:true,passive:true})});
-    setTimeout(openGate,900);}
+    setTimeout(openGate,2200);}
 
   // Seasons
   var sb=document.querySelectorAll('.season-btn'),sp=document.querySelectorAll('.season');
