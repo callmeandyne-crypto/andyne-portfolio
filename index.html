@@ -11,7 +11,11 @@
 <meta property="og:site_name" content="Andyne">
 <meta property="og:title" content="Andyne — Khu vườn marketing mini">
 <meta property="og:description" content="Andyne giúp doanh nghiệp nhỏ kể câu chuyện đúng với khách hàng: content & SEO có AI hỗ trợ, quy trình AI cho team nhỏ, kế hoạch IMC & branding.">
-<meta name="twitter:card" content="summary">
+<meta property="og:url" content="https://andyne.vercel.app/">
+<meta property="og:image" content="https://andyne.vercel.app/works/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FAF5EA'/%3E%3Cpath d='M32 56V30' stroke='%236B4A2F' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M32 38C20 38 13 30 12 18C24 19 31 26 32 38Z' fill='%2324573A'/%3E%3Cpath d='M32 31C43 31 50 24 52 13C40 14 33 20 32 31Z' fill='%232F7D4F'/%3E%3Ccircle cx='48' cy='50' r='5' fill='%23F5DE96'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -180,6 +184,17 @@ svg.seeds{position:absolute;left:-34%;top:44%;width:96%;height:42%;pointer-event
 .chip-real{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
 .todo{display:inline-block;margin-top:6px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--primary);background:var(--surface-alt);padding:2px 8px;border-radius:var(--r-sm)}
 
+/* Vườn tranh */
+.works-lead{margin-top:10px;max-width:40em}
+.works{column-count:3;column-gap:16px}
+.work{display:block;width:100%;break-inside:avoid;margin:0 0 16px;padding:10px;background:var(--surface);border:1px solid var(--outline);border-radius:var(--r-lg);cursor:zoom-in;text-align:left;font-family:inherit;color:inherit;transition:transform .15s,box-shadow .15s}
+.work:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(17,26,20,.08)}
+.work img{display:block;width:100%;height:auto;border-radius:var(--r-md);background:var(--neutral)}
+.work .cap{display:block;padding:12px 6px 4px;font-size:13px;color:var(--muted)}
+.work .cap b{display:block;font-size:15px;color:var(--ink);margin-bottom:2px}
+@media (max-width:860px){.works{column-count:2}}
+@media (max-width:480px){.works{column-count:1}}
+
 /* Kho hạt giống */
 .certs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .cert{background:var(--surface);border:1px solid var(--outline);border-radius:var(--r-lg);padding:18px;display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;cursor:zoom-in;text-align:left;font-family:inherit;color:inherit;transition:transform .15s,box-shadow .15s}
@@ -277,6 +292,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <li><a href="#ba-luong">Dịch vụ</a></li>
       <li><a href="#tuoi-dem">AI ngoài giờ</a></li>
       <li><a href="#nha-kinh">Dự án</a></li>
+      <li><a href="#vuon-tranh">Thiết kế</a></li>
       <li><a href="#kho-hat">Chứng chỉ</a></li>
     </ul>
     <a class="btn btn-primary" href="https://www.facebook.com/dieumy.haluongthi" target="_blank" rel="noopener">Nhắn tư vấn</a>
@@ -449,10 +465,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div class="top"><span class="mono" style="color:var(--primary)">Cây 02 · Cộng đồng &amp; sự kiện</span><span class="chip chip-real">Dự án thật</span></div>
           <h3>“Đi làm với AI” — KES x SG</h3>
           <p class="sub">Mình là mod của nhóm Facebook cộng đồng “Đi làm với AI”, và ở ban tổ chức workshop cùng tên, phụ trách dự trù chi phí và kịch bản MC.</p>
-          <div class="meta"><span class="chip">Mod nhóm Facebook</span><span class="chip">Workshop 10/2026</span><span class="chip">Cost list</span><span class="chip">Kịch bản MC</span></div>
+          <div class="meta"><span class="chip">Mod nhóm Facebook</span><span class="chip">Workshop 10/2026</span><span class="chip">Cost list</span><span class="chip">Kịch bản MC</span><span class="chip">Thiết kế ấn phẩm</span></div>
           <div class="links">
             <a class="btn btn-primary more" href="https://www.facebook.com/groups/dilamvoiai" target="_blank" rel="noopener">Ghé nhóm cộng đồng →</a>
             <a class="btn btn-secondary more" href="https://www.facebook.com/dieumy.haluongthi/posts/pfbid02QtnHLDZLpmXY11HpiwMjdjtX88RuZ4x9HTS9pqSs5f8HhhMRAwUNaa4itxYZBCZUl" target="_blank" rel="noopener">Xem recap workshop →</a>
+            <a class="btn btn-secondary more" href="#vuon-tranh">Xem bộ ấn phẩm ↓</a>
           </div>
         </div>
         <div>
@@ -477,10 +494,45 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     </div>
   </section>
 
+  <!-- 06 Vườn tranh -->
+  <section id="vuon-tranh" class="zone reveal" aria-labelledby="h-works">
+    <div class="zone-head">
+      <div class="label mono sign">[06] Vườn tranh · Thiết kế</div>
+      <h2 id="h-works">Bộ ấn phẩm cho workshop “Đi làm với AI”.</h2>
+      <p class="lead works-lead">Trọn bộ nhận diện cho buổi workshop KesFlow tại TP.HCM: từ standee, banner, bài đăng đến bảng hashtag, khung check-in và móc khóa. Bấm vào từng ảnh để xem lớn.</p>
+    </div>
+    <div class="works">
+      <button class="work" data-img="w-standee" aria-label="Xem Standee sự kiện">
+        <img id="w-standee" src="works/standee.webp" alt="Standee sự kiện cho workshop Đi làm với AI" loading="lazy">
+        <span class="cap"><b>Standee sự kiện</b>In khổ 60×160 cm</span>
+      </button>
+      <button class="work" data-img="w-post" aria-label="Xem Bài đăng Facebook vuông">
+        <img id="w-post" src="works/post.webp" alt="Bài đăng Facebook vuông cho workshop Đi làm với AI" loading="lazy">
+        <span class="cap"><b>Bài đăng Facebook vuông</b>1200×1200 · giới thiệu diễn giả và nội dung</span>
+      </button>
+      <button class="work" data-img="w-hashtag" aria-label="Xem Bảng hashtag & linh vật cầm tay">
+        <img id="w-hashtag" src="works/hashtag.webp" alt="Bảng hashtag & linh vật cầm tay cho workshop Đi làm với AI" loading="lazy">
+        <span class="cap"><b>Bảng hashtag & linh vật cầm tay</b>Đạo cụ chụp ảnh tại sự kiện</span>
+      </button>
+      <button class="work" data-img="w-banner" aria-label="Xem Banner sự kiện Facebook">
+        <img id="w-banner" src="works/banner.webp" alt="Banner sự kiện Facebook cho workshop Đi làm với AI" loading="lazy">
+        <span class="cap"><b>Banner sự kiện Facebook</b>1200×630 · ảnh bìa sự kiện</span>
+      </button>
+      <button class="work" data-img="w-frame" aria-label="Xem Khung ảnh check-in">
+        <img id="w-frame" src="works/frame.webp" alt="Khung ảnh check-in cho workshop Đi làm với AI" loading="lazy">
+        <span class="cap"><b>Khung ảnh check-in</b>#Check in HCM · dùng cho ảnh chụp tại workshop</span>
+      </button>
+      <button class="work" data-img="w-logos" aria-label="Xem Logo KesFlow làm móc khóa">
+        <img id="w-logos" src="works/logos.webp" alt="Logo KesFlow làm móc khóa cho workshop Đi làm với AI" loading="lazy">
+        <span class="cap"><b>Logo KesFlow làm móc khóa</b>3 phiên bản nền: trong, xanh, kem</span>
+      </button>
+    </div>
+  </section>
+
   <!-- 06 Kho hạt giống -->
   <section id="kho-hat" class="zone reveal" aria-labelledby="h-certs">
     <div class="zone-head">
-      <div class="label mono sign">[06] Kho hạt giống · Chứng chỉ</div>
+      <div class="label mono sign">[07] Kho hạt giống · Chứng chỉ</div>
       <h2 id="h-certs">Hạt giống đã gieo.</h2>
     </div>
     <div class="certs">
@@ -514,7 +566,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <footer><div class="wrap"><span>© 2026 Andyne · Khu vườn marketing mini</span><span>Thiết kế cùng AI theo design system "Vườn số"</span></div></footer>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-label="Xem chứng chỉ"><img alt="" id="lb-img"></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Xem ảnh lớn"><img alt="" id="lb-img"></div>
 
 <script>
 (function(){
@@ -580,7 +632,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
   // Lightbox
   var lb=document.getElementById('lightbox'),li=document.getElementById('lb-img');
-  document.querySelectorAll('.cert').forEach(function(c){c.addEventListener('click',function(){var im=document.getElementById(c.dataset.img);li.src=im.src;li.alt=im.alt;lb.classList.add('on');});});
+  document.querySelectorAll('.cert,.work').forEach(function(c){c.addEventListener('click',function(){var im=document.getElementById(c.dataset.img);li.src=im.src;li.alt=im.alt;lb.classList.add('on');});});
   lb.addEventListener('click',function(){lb.classList.remove('on')});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
 
