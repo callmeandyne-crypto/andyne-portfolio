@@ -195,6 +195,11 @@ svg.seeds{position:absolute;left:-34%;top:44%;width:96%;height:42%;pointer-event
 .work .cap b{display:block;font-size:15px;color:var(--ink);margin-bottom:2px}
 @media (max-width:860px){.works{column-count:2}}
 @media (max-width:480px){.works{column-count:1}}
+@media (max-width:600px){
+  .case .stages{grid-template-columns:repeat(2,1fr);gap:12px 10px}
+  .case.feature .stages{margin-top:22px}
+  .stage-btn .mono{white-space:nowrap}
+}
 
 /* Kho hạt giống */
 .certs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
@@ -324,7 +329,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
   <!-- 01 Cổng vườn -->
   <section id="cong-vuon" class="hero" aria-labelledby="h-hero">
-    <div class="giant" aria-hidden="true">GROW</div>
     <div>
       <span class="status">Đang nhận dự án mới</span>
       <div class="label mono sign">[01] Cổng vườn · Giới thiệu</div>
@@ -430,7 +434,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div style="position:relative">
         <div class="mono lbl">[04] Tưới đêm · AI ngoài giờ</div>
         <h2 id="h-night">Mình nghỉ, AI vẫn tưới vườn.</h2>
-        <p>Những trợ lý AI mình dựng chạy theo lịch — gom tin, nháp bài, nhắc việc — để khách hàng không phải đợi tới sáng.</p>
+        <p>Trợ lý AI có thể chạy theo lịch — gom tin, nháp bài, nhắc việc — để khách hàng không phải đợi tới sáng. Đây là những việc mình có thể dựng cho bạn.</p>
       </div>
       <div class="log" style="position:relative">
         <span class="note">// ví dụ những việc trợ lý AI có thể làm</span><br>
@@ -568,7 +572,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
   <!-- 07 Hòm thư -->
   <section id="hom-thu" class="mailbox zone reveal" aria-labelledby="h-mail">
-    <div class="label mono sign" style="justify-content:center">[07] Hòm thư vườn · Liên hệ</div>
+    <div class="label mono sign" style="justify-content:center">[08] Hòm thư vườn · Liên hệ</div>
     <h2 id="h-mail">Thương hiệu của bạn đang cần chăm phần nào?</h2>
     <p class="lead">Kể mình nghe về mầm “sản phẩm” về bạn,<br>mình sẽ đồng hành chăm cây “khách hàng” cùng bạn.</p>
     <div class="actions">
