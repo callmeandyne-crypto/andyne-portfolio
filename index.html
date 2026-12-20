@@ -186,15 +186,15 @@ svg.seeds{position:absolute;left:-34%;top:44%;width:96%;height:42%;pointer-event
 .todo{display:inline-block;margin-top:6px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--primary);background:var(--surface-alt);padding:2px 8px;border-radius:var(--r-sm)}
 
 /* Giai đoạn mở sẵn (thẻ nổi bật) */
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:st}
-.steps li{position:relative;background:var(--neutral);border-radius:var(--r-md);padding:14px 16px 14px 58px}
-.steps li::before{counter-increment:st;content:"0" counter(st);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--surface-alt);color:var(--primary);font:600 12px 'JetBrains Mono',monospace}
-.steps li:not(:last-child)::after{content:"";position:absolute;left:28px;top:48px;bottom:-12px;width:2px;background:var(--surface-alt)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:st}
+.steps li{position:relative;background:var(--neutral);border-radius:var(--r-md);padding:12px 16px 12px 58px}
+.steps li::before{counter-increment:st;content:"0" counter(st);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--surface-alt);color:var(--primary);font:600 12px 'JetBrains Mono',monospace}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:28px;top:44px;bottom:-10px;width:2px;background:var(--surface-alt)}
 .steps .st-k{display:block;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--primary);margin-bottom:2px}
 .steps b{display:block;color:var(--ink);margin-bottom:3px}
 .steps p{color:var(--muted);font-size:15px;line-height:1.55;margin:0}
 /* Thẻ xem trước link */
-.link-card{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:start;margin-top:20px;padding:16px;background:var(--inverse);color:var(--on-inverse);border-radius:var(--r-lg);text-decoration:none;transition:transform .15s,box-shadow .15s}
+.link-card{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:center;margin-top:18px;padding:14px 16px;background:var(--inverse);color:var(--on-inverse);border-radius:var(--r-lg);text-decoration:none;transition:transform .15s,box-shadow .15s}
 .link-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(17,26,20,.18)}
 .link-card .lc-ico{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;background:var(--secondary);color:var(--on-secondary);font-weight:800;font-size:16px;letter-spacing:-.02em}
 .link-card .lc-kick{display:block;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--secondary)}
@@ -500,16 +500,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div>
           <div class="top"><span class="mono" style="color:var(--primary)">Cây 01 · Business Development</span><span class="chip chip-real">Vị trí hiện tại</span></div>
           <h3>BD tại W0S — Biệt đội MKT đánh thuê</h3>
-          <p class="sub">Mình tìm những doanh nghiệp đang cần người làm marketing, hỏi kỹ để hiểu đúng nhu cầu, rồi chuyển brief để PM lên phương án phù hợp.</p>
+          <p class="sub">Tìm khách đang cần làm marketing, hiểu đúng nhu cầu rồi chuyển brief cho PM.</p>
           <div class="meta"><span class="chip">Tìm &amp; chấm lead</span><span class="chip">Khảo sát nhu cầu</span><span class="chip">Brief cho PM</span><span class="chip">Follow-up</span></div>
           <a class="link-card" href="https://w0s-biet-doi-mkt-vercel.vercel.app/#team" target="_blank" rel="noopener">
             <span class="lc-ico">W0S</span>
             <span>
               <span class="lc-kick">Người đồng hành cùng chủ vườn</span>
               <span class="lc-t">W0S — Biệt đội MKT đánh thuê</span>
-              <span class="lc-d">Đội marketing thuê ngoài: tăng trưởng doanh thu sàn, thương hiệu, trải nghiệm sự kiện và đội ngũ nội bộ từ số 0.</span>
               <span class="lc-role">My trong đội ngũ · BD · Founder Associate</span>
-              <span class="lc-go">Xem trang đội ngũ W0S → <span class="lc-url">w0s-biet-doi-mkt-vercel.vercel.app</span></span>
+              <span class="lc-go">Xem trang đội ngũ W0S →</span>
             </span>
           </a>
         </div>
@@ -522,16 +521,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div>
           <div class="top"><span class="mono" style="color:var(--primary)">Cây 02 · Quản trị cộng đồng</span><span class="chip chip-real">Vai trò hiện tại</span></div>
           <h3>Mod nhóm Facebook “Đi làm với AI”</h3>
-          <p class="sub">Mình là mod của nhóm cộng đồng “Đi làm với AI” — nơi người đi làm cùng trao đổi cách đưa AI vào công việc hằng ngày.</p>
+          <p class="sub">Thành viên ban mod của nhóm cộng đồng người đi làm dùng AI.</p>
           <div class="meta"><span class="chip">Mod nhóm Facebook</span><span class="chip">Cộng đồng AI</span><span class="chip">KesFlow x SG</span></div>
           <a class="link-card" href="https://www.facebook.com/groups/dilamvoiai" target="_blank" rel="noopener">
             <span class="lc-ico">AI</span>
             <span>
               <span class="lc-kick">Nhóm cộng đồng trên Facebook</span>
               <span class="lc-t">Đi làm với AI</span>
-              <span class="lc-d">Nơi người đi làm trao đổi cách đưa AI vào công việc hằng ngày — do KesFlow x SG xây dựng.</span>
               <span class="lc-role">My trong nhóm · Ban mod</span>
-              <span class="lc-go">Ghé nhóm cộng đồng → <span class="lc-url">facebook.com/groups/dilamvoiai</span></span>
+              <span class="lc-go">Ghé nhóm cộng đồng →</span>
             </span>
           </a>
         </div>
@@ -544,7 +542,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div>
           <div class="top"><span class="mono" style="color:var(--primary)">Cây 03 · Tổ chức sự kiện</span><span class="chip chip-real">Dự án thật</span></div>
           <h3>Workshop “Đi làm với AI” — KES x SG</h3>
-          <p class="sub">Mình ở ban tổ chức workshop offline tại TP.HCM, phụ trách dự trù chi phí, kịch bản MC và thiết kế bộ ấn phẩm cho sự kiện.</p>
+          <p class="sub">Ban tổ chức workshop offline tại TP.HCM: dự trù chi phí, kịch bản MC, thiết kế ấn phẩm.</p>
           <div class="meta"><span class="chip">17/10/2026</span><span class="chip">Cost list</span><span class="chip">Kịch bản MC</span><span class="chip">Thiết kế ấn phẩm</span></div>
           <div class="links">
             <a class="btn btn-secondary more" href="https://www.facebook.com/dieumy.haluongthi/posts/pfbid02QtnHLDZLpmXY11HpiwMjdjtX88RuZ4x9HTS9pqSs5f8HhhMRAwUNaa4itxYZBCZUl" target="_blank" rel="noopener">Xem recap workshop →</a>
@@ -718,16 +716,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
      ['Gieo','Chiến lược','Chọn Pillar & Angle cho bài branding Xanh SM.'],
      ['Chăm','Thực thi','Viết theo Hook – World – Brand Connection – Impression.'],
      ['Thu hoạch','Kết quả / bài học','Cấu trúc này giúp bài branding kể chuyện mà vẫn nhắc thương hiệu tự nhiên.']],
-    [['Hạt giống','Bối cảnh','Workshop offline “Đi làm với AI” do KesFlow và SG tổ chức tại TP.HCM ngày 17/10, với diễn giả Hưng Kescy.'],
-     ['Gieo','Vai trò của mình','Lên bảng dự trù chi phí (cost list), viết kịch bản MC và thiết kế bộ ấn phẩm: standee, banner, bài đăng, bảng hashtag, khung check-in, móc khóa.'],
-     ['Chăm','Cách làm','Phối hợp với team qua các buổi họp online, cập nhật kế hoạch trên cùng một bảng để mọi người nắm tiến độ.'],
-     ['Thu hoạch','Điều mình nhận được','Workshop diễn ra trọn vẹn. Thứ “lãi” nhất là sự gắn kết với cộng đồng và động lực để tham gia hoạt động bên ngoài nhiều hơn.']],
-    [['Hạt giống','Bối cảnh','W0S làm marketing thuê ngoài: kết nối một freelancer chuyên môn, freelancer kèm người quản lý tiến độ, hoặc cả một đội marketing chạy định kỳ — tùy nhu cầu của doanh nghiệp.'],
-     ['Gieo','Vai trò của mình','Tìm khách từ Facebook, Threads và giới thiệu; tiếp cận bằng lời chào viết riêng theo đúng bài đăng của họ, rồi hỏi để hiểu vấn đề, mục tiêu, phạm vi, ngân sách và người quyết định.'],
-     ['Chăm','Cách làm','Theo quy trình 8 bước từ ghi nhận lead đến chốt: chấm lead A/B/C, gửi brief đủ thông tin cho PM, đặt lịch buổi trình bày phương án và follow-up sau đó.'],
-     ['Thu hoạch','Nguyên tắc mình giữ','Hiểu khách trước khi đề xuất. Không spam, không ép mua gói lớn, không hứa điều team chưa xác nhận — kể cả khi điều đó làm chậm việc chốt đơn.']],
-    [['Hạt giống','Bối cảnh','“Đi làm với AI” là nhóm Facebook do KesFlow và SG xây dựng cho người đi làm muốn đưa AI vào công việc hằng ngày.'],
-     ['Gieo','Vai trò của mình','Thành viên ban mod của nhóm cộng đồng.'],
+    [['Hạt giống','Bối cảnh','KesFlow x SG tổ chức tại TP.HCM ngày 17/10, diễn giả Hưng Kescy.'],
+     ['Gieo','Vai trò của mình','Cost list, kịch bản MC, bộ ấn phẩm: standee, banner, bài đăng, hashtag, check-in, móc khóa.'],
+     ['Chăm','Cách làm','Họp online, cập nhật chung một bảng kế hoạch.'],
+     ['Thu hoạch','Điều mình nhận được','Workshop diễn ra trọn vẹn; “lãi” nhất là sự gắn kết với cộng đồng.']],
+    [['Hạt giống','Bối cảnh','W0S làm marketing thuê ngoài: freelancer, freelancer kèm quản lý, hoặc cả đội chạy định kỳ.'],
+     ['Gieo','Vai trò của mình','Tìm khách từ Facebook, Threads, giới thiệu; hỏi rõ vấn đề, mục tiêu, ngân sách.'],
+     ['Chăm','Cách làm','Quy trình 8 bước: chấm lead A/B/C, gửi brief cho PM, hẹn trình bày, follow-up.'],
+     ['Thu hoạch','Nguyên tắc mình giữ','Hiểu khách trước khi đề xuất. Không spam, không ép mua, không hứa điều team chưa xác nhận.']],
+    [['Hạt giống','Bối cảnh','Nhóm Facebook do KesFlow x SG xây dựng cho người đi làm muốn đưa AI vào công việc.'],
+     ['Gieo','Vai trò của mình','Thành viên ban mod của nhóm.'],
      ['Chăm','Cách làm',''],
      ['Thu hoạch','Điều mình nhận được','']]
   ];
@@ -736,7 +734,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     if(card.classList.contains('feature')){
       var ol=document.createElement('ol');ol.className='steps';
       data.forEach(function(d){if(!d[2])return;var li=document.createElement('li');
-        li.innerHTML='<span class="st-k">'+d[0]+'</span><b>'+d[1]+'</b><p>'+d[2]+'</p>';ol.appendChild(li);});
+        li.innerHTML='<span class="st-k">'+d[0]+' · '+d[1]+'</span><p>'+d[2]+'</p>';ol.appendChild(li);});
       tabs.replaceWith(ol);body.remove();return;
     }
     data.forEach(function(d,i){var b=document.createElement('button');b.className='stage-btn';b.setAttribute('role','tab');
